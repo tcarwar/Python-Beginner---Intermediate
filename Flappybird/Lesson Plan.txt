@@ -1,0 +1,15 @@
+'''
+Objective:  To create a Star Wars game and learn about new methods of processing mouse events.
+- To revise the commands from the previous lessons
+- To add the background
+- To add the Millenium Falcon sprite to the game
+- To set up the movement of the Millenium Falcon
+- To create the Laser class
+- To teach the Millenium Falcon how to shoot
+- To add the enemies
+- To set up the hits on the enemies
+- To add the victory
+- To add the meteor
+- To draw the lesson's conclusions
+- To get homework
+'''

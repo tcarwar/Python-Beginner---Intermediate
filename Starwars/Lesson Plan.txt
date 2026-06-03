@@ -1,0 +1,14 @@
+'''
+    Objective: To start developing the Tanks game: create a background, the main character, and enable it to shoot.
+        - To revise the commands from the previous lesson
+        - To discuss the game rules
+        - To load the background texture
+        - To create the green tank
+        - To program the rotation of the green tank.
+        - To program the movement of the green tank.
+        - To create the Bullet class
+        - To program the shooting
+        - To program the flight of bullets
+        - To get homework
+
+'''
